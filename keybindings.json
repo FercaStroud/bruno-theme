@@ -1,0 +1,213 @@
+// Place your key bindings in this file to override the defaults
+[
+    //
+    // === IntelliJ IDEA Core Navigation ===
+    //
+    {
+        "key": "cmd+b",
+        "command": "editor.action.goToDeclaration"
+    },
+    {
+        "key": "cmd+click",
+        "command": "editor.action.openLink"
+    },
+    {
+        "key": "cmd+alt+b",
+        "command": "editor.action.goToImplementation"
+    },
+    {
+        "key": "shift+cmd+b",
+        "command": "editor.action.goToTypeDefinition"
+    },
+    {
+        "key": "cmd+u",
+        "command": "editor.action.goToReferences"
+    },
+    {
+        "key": "cmd+e",
+        "command": "workbench.action.openRecent"
+    },
+    {
+        "key": "cmd+shift+e",
+        "command": "workbench.action.openRecentlyOpened"
+    },
+    {
+        "key": "cmd+alt+left",
+        "command": "workbench.action.navigateBack"
+    },
+    {
+        "key": "cmd+alt+right",
+        "command": "workbench.action.navigateForward"
+    },
+    //
+    // === Search / Everywhere ===
+    //
+    {
+        "key": "shift+shift",
+        "command": "workbench.action.quickOpenNavigateNext",
+        "when": "inQuickOpen"
+    },
+    {
+        "key": "shift+shift",
+        "command": "workbench.action.quickOpen"
+    },
+    {
+        "key": "cmd+o",
+        "command": "workbench.action.quickOpen"
+    },
+    {
+        "key": "cmd+shift+o",
+        "command": "workbench.action.gotoSymbol"
+    },
+    //
+    // === Refactor ===
+    //
+    {
+        "key": "shift+f6",
+        "command": "editor.action.rename"
+    },
+    {
+        "key": "alt+cmd+v",
+        "command": "editor.action.extractVariable"
+    },
+    {
+        "key": "alt+cmd+m",
+        "command": "editor.action.extractMethod"
+    },
+    //
+    // === Editing ===
+    //
+    {
+        "key": "cmd+/",
+        "command": "editor.action.commentLine"
+    },
+    {
+        "key": "cmd+d",
+        "command": "editor.action.copyLinesDownAction"
+    },
+    {
+        "key": "alt+up",
+        "command": "editor.action.moveLinesUpAction"
+    },
+    {
+        "key": "alt+down",
+        "command": "editor.action.moveLinesDownAction"
+    },
+    {
+        "key": "cmd+y",
+        "command": "editor.action.deleteLines"
+    },
+    {
+        "key": "cmd+shift+v",
+        "command": "editor.action.clipboardRing"
+    },
+    //
+    // === Code Actions ===
+    //
+    {
+        "key": "alt+enter",
+        "command": "editor.action.quickFix"
+    },
+    {
+        "key": "cmd+enter",
+        "command": "editor.action.insertLineAfter"
+    },
+    {
+        "key": "cmd+shift+enter",
+        "command": "editor.action.insertLineBefore"
+    },
+    //
+    // === File Actions ===
+    //
+    {
+        "key": "cmd+n",
+        "command": "workbench.action.files.newUntitledFile"
+    },
+    {
+        "key": "cmd+shift+n",
+        "command": "workbench.action.quickOpenNavigateNext"
+    },
+    {
+        "key": "cmd+w",
+        "command": "workbench.action.closeActiveEditor"
+    },
+    {
+        "key": "cmd+shift+w",
+        "command": "workbench.action.closeAllEditors"
+    },
+    //
+    // === Running / Terminal ===
+    //
+    {
+        "key": "ctrl+r",
+        "command": "workbench.action.debug.start"
+    },
+    {
+        "key": "cmd+shift+r",
+        "command": "workbench.action.terminal.runSelectedText"
+    },
+    {
+        "key": "alt+f12",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    //
+    // === Panels / Project View ===
+    //
+    {
+        "key": "cmd+1",
+        "command": "workbench.view.explorer"
+    },
+    {
+        "key": "cmd+2",
+        "command": "workbench.view.search"
+    },
+    {
+        "key": "cmd+9",
+        "command": "workbench.view.debug"
+    },
+    {
+        "key": "cmd+0",
+        "command": "workbench.view.extensions"
+    },
+    //
+    // === Code Folding ===
+    //
+    {
+        "key": "cmd+minus",
+        "command": "editor.fold"
+    },
+    {
+        "key": "cmd+equal",
+        "command": "editor.unfold"
+    },
+    {
+        "key": "cmd+shift+minus",
+        "command": "editor.foldAll"
+    },
+    {
+        "key": "cmd+shift+equal",
+        "command": "editor.unfoldAll"
+    },
+    //
+    // === Tabs ===
+    //
+    {
+        "key": "alt+left",
+        "command": "workbench.action.previousEditor"
+    },
+    {
+        "key": "alt+right",
+        "command": "workbench.action.nextEditor"
+    },
+    {
+        "key": "cmd+shift+t",
+        "command": "workbench.action.reopenClosedEditor"
+    },
+    //
+    // === Your Custom Shortcut ===
+    //
+    {
+        "key": "cmd+i",
+        "command": "composerMode.agent"
+    }
+]
